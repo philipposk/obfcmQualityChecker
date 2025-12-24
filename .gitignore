@@ -1,0 +1,59 @@
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*.Rproj
+*.Rproj.user
+.Rproj.user/
+*.Rcheck/
+.Rbuildignore
+
+# Package build
+*.tar.gz
+*.zip
+*.pdf
+man/*.Rd
+NAMESPACE
+inst/doc/
+
+# Documentation
+vignettes/*.html
+vignettes/*.pdf
+vignettes/*.R
+
+# Test coverage
+coverage/
+.covrignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*_cache/
+*_files/
+
+# Output
+output/
+results/
+figures/
+*.png
+*.jpg
+*.pdf
+
+# Data (if large)
+data/*.csv
+data/*.rds
+!inst/extdata/*.csv
+

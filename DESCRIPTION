@@ -1,0 +1,32 @@
+Package: obfcmQualityChecker
+Type: Package
+Title: OBFCM Data Quality Checker and Validator
+Version: 1.0.0
+Authors@R: person("Filippos", "Ktistakis", email = "philipposk@users.noreply.github.com", role = c("aut", "cre"))
+Description: Comprehensive tool for validating OBFCM (On-Board Fuel Consumption 
+    Monitoring) datasets. Includes quality checks, pattern detection, validation 
+    steps from Paper A analysis, and visualization capabilities. Supports large 
+    datasets (10M+ rows) and compressed file formats (ZIP, 7Z).
+License: MIT
+URL: https://github.com/philipposk/obfcmQualityChecker
+BugReports: https://github.com/philipposk/obfcmQualityChecker/issues
+Depends: R (>= 4.0.0)
+Imports:
+    data.table (>= 1.14.0),
+    dplyr (>= 1.0.0),
+    ggplot2 (>= 3.3.0),
+    knitr (>= 1.30),
+    rmarkdown (>= 2.5),
+    DT (>= 0.17),
+    tidyr (>= 1.1.0),
+    readr (>= 1.4.0),
+    stringr (>= 1.4.0)
+Suggests:
+    testthat (>= 3.0.0),
+    devtools (>= 2.3.0),
+    usethis (>= 2.0.0),
+    roxygen2 (>= 7.1.0)
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.0
+

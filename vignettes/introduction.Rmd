@@ -1,0 +1,78 @@
+---
+title: "Introduction to obfcmQualityChecker"
+author: "Filippos Dimitrios Ktistakis"
+date: "`r Sys.Date()`"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Introduction to obfcmQualityChecker}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.width = 7,
+  fig.height = 5
+)
+```
+
+## Introduction
+
+`obfcmQualityChecker` is a comprehensive R package for validating OBFCM (On-Board Fuel Consumption Monitoring) datasets. This vignette provides an overview of the package capabilities.
+
+## Installation
+
+```{r install, eval = FALSE}
+# Install from GitHub
+devtools::install_github("philipposk/obfcmQualityChecker")
+
+# Load the package
+library(obfcmQualityChecker)
+```
+
+## Quick Start
+
+```{r quickstart, eval = FALSE}
+# Load your data
+data <- load_data("path/to/obfcm_data.csv")
+
+# Run quality checks
+results <- run_quality_checks(data)
+
+# Visualize results
+plot_quality_summary(results)
+plot_validation_steps_summary(results)
+```
+
+## Features
+
+### Quality Checks
+
+The package includes comprehensive quality checks for:
+- Missing values (NA)
+- Zero values
+- Constant columns
+- Low cardinality columns
+- Domain range validation
+
+### Pattern Detection
+
+Detect suspicious patterns:
+- Round numbers
+- Repetitive sequences
+- Benford's Law violations
+- Manufacturer-specific patterns
+
+### Validation Steps
+
+All 8 validation steps from Paper A analysis are included.
+
+### Visualizations
+
+Comprehensive visualization functions for all results.
+
+## For More Information
+
+See the package documentation and README for detailed examples.
