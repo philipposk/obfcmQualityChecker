@@ -173,11 +173,3 @@ Summary:
 }
 
 # Run main function
-if (!interactive()) {
-  main()
-} else {
-  cat("This script should be run from the command line:
-")
-  cat("Rscript OBFCM_Data_Quality_Checker.R
-")
-}
